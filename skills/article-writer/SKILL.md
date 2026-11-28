@@ -54,7 +54,7 @@ Default to Substack as the primary platform, with a LinkedIn newsletter adaptati
    - The intended reader, including what they already know.
    - The one thing the reader should take away.
    - The article's goal (grow subscribers, build authority, generate leads or support a future product).
-4. Gather the raw material before writing:
+6. Gather the raw material before writing:
    - The user's real stories and experiences.
    - Actual numbers and results.
    - Screenshots and documents.

@@ -40,13 +40,13 @@ Do not ask for information that is already available in the conversation or supp
 
 ### Step 2: Read the author profile if available
 
-Look for an available `author-profile.md` or equivalent author profile supplied through the conversation or project files.
+Look for a completed `author-profile.md` or equivalent author profile supplied through the conversation or accessible project files. The repository's root-level `author-profile.md` is a blank interview guide/template, not a completed profile for the current author.
 
-If found, grade the article's voice against it.
+If a completed author profile is available, grade the article's voice against its stated tone, style, language convention, audience and exclusions. If no completed author profile is available, grade voice on whether the writing sounds like a real, specific person and state that no completed author profile was available. Do not invent details about the author.
 
-If no author profile is available, grade voice on whether the writing sounds like a real, specific person. Note that no author profile was available.
+If the article concerns a company, brand or organisation, look for the completed brand profile for that exact organisation. Use it to check factual consistency, approved claims, positioning, terminology, tone and exclusions. The repository's root-level `brand-profile.md` is a blank interview guide/template, not a completed company profile. If no completed profile is available, do not assume company facts; identify claims that need confirmation. If the author has answered no to writing about a company, do not initiate a brand interview or require a brand profile.
 
-Do not invent details about the author.
+Keep the two sources distinct: the author profile governs the author's identity and personal voice; the relevant brand profile governs confirmed organisational information. Do not treat company tone as a replacement for the author's voice, and do not attribute organisational achievements to the author unless confirmed.
 
 ### Step 3: Grade across 8 dimensions (each 1-10)
 

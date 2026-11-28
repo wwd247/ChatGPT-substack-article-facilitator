@@ -1,0 +1,25 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "substack-article-facilitator",
+  "version": "0.1.0",
+  "description": "A coordinated article-planning, writing and grading workflow for Substack posts, LinkedIn newsletters and blogs.",
+  "author": {
+    "name": "Darren Thompson"
+  },
+  "repository": "https://github.com/wwd247/ChatGPT-substack-article-facilitator",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Substack Article Facilitator",
+        "shortDescription": "Substack article workflow",
+        "longDescription": "A three-part editorial workflow: Article Coach plans and guides the article, Article Writer develops and revises the draft, and Article Grader evaluates it against eight quality dimensions and recommends improvements.",
+        "developerName": "Darren Thompson",
+        "category": "Productivity",
+        "capabilities": [
+          "Interactive"
+        ],
+        "defaultPrompt": "Help me plan, write and grade a Substack article."
+      }
+    }
+  }
+}

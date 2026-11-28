@@ -22,19 +22,19 @@ This audit checks the repository files and their instructions. It is not, by its
   - [x] `skills/article-grader/SKILL.md`
   - [x] `author-profile.md`
   - [x] `brand-profile.md`
-- [ ] Check that internal file references and paths are correct.
-- [ ] Check that the README accurately describes the actual repository.
+- [x] Check that internal file references and paths are correct.
+- [x] Check that the README accurately describes the actual repository.
 
-**Stage outcome / findings:** All seven expected files have been confirmed at their documented paths. README was absent initially and has now been created and re-fetched successfully. Cross-file references and content consistency remain to be checked.
+**Stage outcome / findings:** Complete. All seven expected files are present at their documented paths, README accurately reflects the repository, and the manifest's repository metadata is consistent. Fixed a malformed reference in `brand-profile.md`, corrected duplicate step numbering in Article Writer, and clarified that Article Coach must confirm profiles before skipping idea generation. The three corrected files were re-fetched and verified.
 
 ### Stage 2 — Check that the three components work together
-- [ ] Confirm Article Coach is the controller of the end-to-end workflow.
-- [ ] Confirm Article Writer follows the agreed writing methodology.
-- [ ] Confirm Article Grader applies the agreed scoring criteria.
-- [ ] Confirm Writer applies Grader recommendations without taking over grading.
-- [ ] Confirm the revision limit and pass threshold are consistent across the skills.
+- [x] Confirm Article Coach is the controller of the end-to-end workflow.
+- [x] Confirm Article Writer follows the agreed writing methodology.
+- [x] Confirm Article Grader applies the agreed scoring criteria.
+- [x] Confirm Writer applies Grader recommendations without taking over grading.
+- [x] Confirm the revision limit and pass threshold are consistent across the skills.
 
-**Stage outcome / findings:** Pending.
+**Stage outcome / findings:** Coach controls the workflow, Writer drafts and applies the Grader's feedback, Grader returns an independent scorecard, and the 8/10 threshold with a maximum of three revision rounds is consistent. Profile handling remains separated and conditional.
 
 ### Stage 3 — Test the important workflow scenarios
 - [ ] Author writes about themselves and their expertise, with no company involvement: brand interview is skipped.
@@ -77,4 +77,4 @@ The repository audit is followed by a practical test in the plugin's actual work
 
 | Date | Update |
 |---|---|
-| 28 November 2026 | Created this tracker before beginning the final repository consistency audit. Confirmed all seven expected files are present; created and verified README. |
+| 28 November 2026 | Created tracker; confirmed all seven files; created README; completed repository inventory and component-handoff review; corrected three consistency issues and verified the changed files. |

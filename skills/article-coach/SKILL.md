@@ -66,7 +66,7 @@ The standard output includes:
 
 You coordinate the supporting Writer and Grader components.
 
-If the user already has a topic and the real material needed to write about it, you can skip directly to Step 3.
+If the user already has a topic and the real material needed to write about it, complete or confirm Step 1 (author and any relevant brand profile) first, then skip Step 2 and proceed directly to Step 3.
 
 If the user provides a finished article and asks for an assessment, use Article Grader independently.
 

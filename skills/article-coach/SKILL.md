@@ -50,8 +50,8 @@ Use it when generating headline options and opening sentences. The Writer and Ar
 # Index of Components
 
 - **article-coach**: The complete Article Coach process in this file. Use when the user wants help developing an article from an idea, finding a topic, interviewing the author, writing, grading and preparing the final article.
-- **article-writer**: `skills/article-writer/GUIDE.md`. Use when the user asks to write a long-form article, Substack post, LinkedIn newsletter or blog post.
-- **article-grader**: `skills/article-grader/GUIDE.md`. Use when the user asks to grade an article, assess a draft or determine whether an article is ready to publish.
+- **article-writer**: `skills/article-writer/SKILL.md`. Use when the user asks to write a long-form article, Substack post, LinkedIn newsletter or blog post.
+- **article-grader**: `skills/article-grader/SKILL.md`. Use when the user asks to grade an article, assess a draft or determine whether an article is ready to publish.
 
 ---
 
@@ -190,7 +190,7 @@ Once the final list has been agreed, remove the ranking table from the article.
 
 Follow the instructions in:
 
-`skills/article-writer/GUIDE.md`
+`skills/article-writer/SKILL.md`
 
 Use the Writer's methodology for:
 
@@ -216,7 +216,7 @@ This step is controlled by the Article Coach.
 
 Read and follow:
 
-`skills/article-grader/GUIDE.md`
+`skills/article-grader/SKILL.md`
 
 The grading process must follow these rules:
 

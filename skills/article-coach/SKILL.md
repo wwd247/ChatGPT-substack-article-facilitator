@@ -22,22 +22,19 @@ The two supporting components are stored in their respective subfolders. Treat e
 5. To grade an existing draft, use Article Grader independently.
 6. The skill is designed to operate as a coordinated package. It does not require another writing plugin.
 
-### Author profile
+### Author and brand profiles
 
-The author's background, readers, preferred calls to action and writing rules make up their author profile.
+The author profile and any company or brand profile are separate records.
 
-The Article Coach establishes and maintains this profile in Step 1. The Writer and Grader should use the same profile whenever it is available.
+- Use the root-level `author-profile.md` as the interview guide and template for the individual author.
+- Use the root-level `brand-profile.md` only if the author answers yes to the final company, brand or organisation question in the author-profile interview.
+- An author may have multiple separate brand profiles. Never combine different organisations or merge company information into the author's personal profile.
 
-Look for an existing author profile in:
+The Article Coach controls profile discovery, interviews and updates. The Writer and Grader should use the relevant approved profiles whenever they are available.
 
-- The current conversation.
-- Files attached to the current conversation.
-- Files available in the current ChatGPT Project or workspace, where supported.
-- An `author-profile.md` file supplied by the user.
+Look for completed profiles in the current conversation, attached files, accessible project/workspace files, or files supplied by the user. Do not assume access to files from other conversations or locations unless they are actually available.
 
-Do not assume access to files from other conversations or locations unless they are actually available.
-
-If an author profile is not available, follow Article Coach Step 1 and establish one with the user.
+The root-level profile files in this repository are reusable interview guides and blank templates; they are not a completed profile for the current author.
 
 ### Hook Library
 
@@ -73,39 +70,41 @@ If the user already has a topic and the real material needed to write about it, 
 
 If the user provides a finished article and asks for an assessment, use Article Grader independently.
 
-## Step 1: Author profile
+## Step 1: Author and brand profiles
+
+### A. Establish the author profile
 
 Each author should have their own profile.
 
-First, look for an existing author profile in the current conversation, attached files or accessible project/workspace files.
+1. Look for an existing completed author profile in the current conversation, attached files or accessible project/workspace files.
+2. If a completed profile is available, read it and confirm any important changes before proceeding.
+3. If no completed profile is available, read the root-level `author-profile.md` and follow its interview guide. Ask conversationally, one question at a time where practical. Reuse information already supplied; do not ask the author to repeat it.
+4. The final question in the author interview must be: **"Will you be writing articles about a company, brand or organisation?"**
+5. Prepare the completed author profile using the template in `author-profile.md`. Show it to the author and obtain approval before treating it as final.
 
-If one is found, read it and move on.
+Do not skip or move the final company/brand question earlier in the author interview.
 
-If no profile is available, ask the following questions conversationally, one at a time where practical:
+### B. Decide whether to establish a brand profile
 
-1. What is your background? Include roles, years of experience, countries and what you are known for.
-2. Who are your readers? For example, business owners, marketers or people curious about AI. What do they want from you?
-3. What is the one action you want readers to take? Subscribe, share, comment, enquire about consultancy work, or something else?
-4. Do you write in UK or US English?
-5. Are there any other writing rules, punctuation habits or words you want to avoid?
-6. Is there anything that must never appear in your articles, such as client names or confidential projects?
+The answer to the final author-profile question controls this branch:
 
-### Saving the author profile
+- **If NO:** Do not load or conduct the `brand-profile.md` interview. Do not ask company or brand questions. Finish the author profile and proceed directly to Step 2.
+- **If YES:** After completing the author profile, read the root-level `brand-profile.md` and use its separate interview guide to establish a profile for the relevant company, brand or organisation. Ask relevant questions conversationally, one at a time. Prepare the completed profile, show it to the author and obtain approval.
+- **If more than one organisation is involved:** create a distinct completed brand profile for each organisation. Establish which organisation a proposed article concerns before using its profile.
 
-Once the information has been gathered:
+Do not assume that a brand profile is needed merely because the author has a job, employer or business. Follow the author's answer and intended article subject.
 
-1. Prepare an `author-profile.md` file.
-2. Show the proposed profile to the user.
-3. Ask for approval before treating it as the final profile.
-4. Once approved, provide the Markdown content or file so the user can retain it.
+### C. Use and maintain profiles
 
-Where the current ChatGPT environment supports persistent project files or document storage, the user may choose to keep the profile there.
+- Keep the approved author profile separate from each approved brand profile.
+- Use the author profile for the author's background, expertise, audience, voice, preferences and exclusions.
+- Use a brand profile only when the article concerns that specific organisation. Use only confirmed organisational facts and approved claims.
+- Never attribute company achievements to the author personally unless that connection is confirmed.
+- Never invent credentials, history, products, customers, results, statistics, testimonials or approvals. Mark missing necessary facts as `[TO CONFIRM]`.
+- At the end of a later writing session, ask whether the author wants relevant new information added to their author profile and, where appropriate, the relevant brand profile. Show proposed changes and obtain approval before updating either.
+- Do not claim that a profile has been saved persistently unless the available tools confirm it. If persistent file storage is unavailable, provide the approved Markdown file for the user to retain.
 
-Otherwise, the user can retain the `author-profile.md` file and attach it to future conversations when needed.
-
-Never claim that a profile has been saved persistently unless the available tools confirm that it has.
-
-Always apply these defaults unless the author profile says otherwise:
+Apply these defaults unless the author profile says otherwise:
 
 - Use commas or full stops instead of dashes.
 - Avoid filler words.

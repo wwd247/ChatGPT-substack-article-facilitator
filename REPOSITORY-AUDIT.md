@@ -2,7 +2,7 @@
 
 **Purpose:** Track the final consistency audit of the Substack Article Facilitator repository so that the scope, decisions and completed work remain visible between sessions.
 
-**Status:** Not started  
+**Status:** Repository audit complete; live workflow trial pending  
 **Last updated:** 28 November 2026
 
 ## Agreed approach
@@ -37,21 +37,21 @@ This audit checks the repository files and their instructions. It is not, by its
 **Stage outcome / findings:** Coach controls the workflow, Writer drafts and applies the Grader's feedback, Grader returns an independent scorecard, and the 8/10 threshold with a maximum of three revision rounds is consistent. Profile handling remains separated and conditional.
 
 ### Stage 3 — Test the important workflow scenarios
-- [ ] Author writes about themselves and their expertise, with no company involvement: brand interview is skipped.
-- [ ] Author writes about one company: the separate profile for that company is used.
-- [ ] Author writes about multiple companies: each organisation has its own profile and only the relevant one is used.
-- [ ] No completed author profile is available: Coach uses the author interview guide.
-- [ ] User only wants an existing article graded: Grader can work independently without unnecessary profile interviews.
+- [x] Author writes about themselves and their expertise, with no company involvement: brand interview is skipped.
+- [x] Author writes about one company: the separate profile for that company is used.
+- [x] Author writes about multiple companies: each organisation has its own profile and only the relevant one is used.
+- [x] No completed author profile is available: Coach uses the author interview guide.
+- [x] User only wants an existing article graded: Grader can work independently without unnecessary profile interviews.
 
-**Stage outcome / findings:** Pending.
+**Stage outcome / findings:** All five scenarios pass an instruction-level walkthrough across Coach, Writer and Grader. These are documented workflow dry-runs, not live execution tests in the plugin environment.
 
 ### Stage 4 — Correct issues and verify changes
-- [ ] Make only corrections supported by the audit findings.
-- [ ] Re-fetch each changed file from GitHub.
-- [ ] Confirm the committed content contains the intended corrections.
-- [ ] Update this tracker with the final outcome and any remaining limitations.
+- [x] Make only corrections supported by the audit findings.
+- [x] Re-fetch each changed file from GitHub.
+- [x] Confirm the committed content contains the intended corrections.
+- [x] Update this tracker with the final outcome and any remaining limitations.
 
-**Stage outcome / findings:** Pending.
+**Stage outcome / findings:** Complete. Corrections were limited to issues found in the review. Updated files were re-fetched and checked after commit. The remaining limitation is that a live plugin/runtime trial has not yet been performed.
 
 ## Important profile rules to preserve
 
@@ -77,4 +77,4 @@ The repository audit is followed by a practical test in the plugin's actual work
 
 | Date | Update |
 |---|---|
-| 28 November 2026 | Created tracker; confirmed all seven files; created README; completed repository inventory and component-handoff review; corrected three consistency issues and verified the changed files. |
+| 28 November 2026 | Completed the four-stage repository audit. All five workflow scenarios passed an instruction-level dry run. Corrected three issues and verified committed changes. Live runtime trial remains separate and pending. |

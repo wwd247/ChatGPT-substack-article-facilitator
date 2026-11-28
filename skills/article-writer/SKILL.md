@@ -45,9 +45,11 @@ Default to Substack as the primary platform, with a LinkedIn newsletter adaptati
 
 ### Step 1: Load Context
 
-1. Look for `author-profile.md` in the available project files or supplied material.
-2. If missing, use Step 1 of the Article Coach process in the main `skills/article-coach/SKILL.md` to establish the author's profile.
-3. Confirm in one short message:
+1. Look for the completed `author-profile.md` in the current conversation, supplied files or accessible project/workspace files. The repository's root-level `author-profile.md` is a blank interview guide/template, not the author's completed personal profile.
+2. If no completed author profile is available, use Step 1 of the Article Coach process in `skills/article-coach/SKILL.md` and its root-level `author-profile.md` guide to establish one. Do not repeatedly ask for information already supplied.
+3. Establish whether this article concerns a specific company, brand or organisation. Follow the author's answer to the final company/brand question in the author-profile process. If the answer is no, do not conduct a brand interview. If yes, locate the completed profile for the particular organisation. The root-level `brand-profile.md` is an interview guide/template, not a completed organisation profile. If a needed completed brand profile is unavailable, use the Article Coach process and that guide to establish it; do not invent company details. If multiple brands exist, use only the profile for the subject of this article.
+4. Keep the author profile and brand profile separate: use the author profile for personal background, expertise, audience and writing voice; use the relevant brand profile only for confirmed organisational information, approved messages and claims. Never attribute company results to the author personally unless confirmed.
+5. Confirm in one short message:
    - The topic.
    - The intended reader, including what they already know.
    - The one thing the reader should take away.

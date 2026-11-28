@@ -7,7 +7,7 @@ description: Separate interview guide and reusable profile template for a compan
 
 ## When to use this file
 
-Use this guide only after the author has answered **yes** to the final question in `author-profile.md): "Will you be writing articles about a company, brand or organisation?"
+Use this guide only after the author has answered **yes** to the final question in `author-profile.md`: "Will you be writing articles about a company, brand or organisation?"
 
 If the answer is **no**, do not conduct this interview and do not ask these questions. The author can proceed directly to article creation.
 
